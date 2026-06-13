@@ -1,0 +1,99 @@
+body {
+  background-color: #eef2f7;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.app-header h1 {
+  font-size: 28px;
+  color: #1e293b;
+  margin: 0;
+}
+
+.about-link {
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.about-link:hover {
+  text-decoration: underline;
+}
+
+.editor-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+}
+
+/* Editör Yazım Alanı Yüksekliği */
+.ql-container {
+  min-height: 400px;
+  font-size: 16px;
+}
+
+/* Kelime Sayacı ve Butonların Bulunduğu Alt Bar */
+.editor-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+}
+
+.stats {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.stats span {
+  margin-right: 15px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-txt {
+  background-color: #10b981;
+  color: white;
+}
+
+.btn-txt:hover {
+  background-color: #059669;
+}
+
+.btn-pdf {
+  background-color: #ef4444;
+  color: white;
+}
+
+.btn-pdf:hover {
+  background-color: #dc2626;
+}
